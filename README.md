@@ -3,6 +3,7 @@
 # Hi. I'm Srishti 👋
 ### AI & GenAI Product Manager | Independent Builder
 
+[![Portfolio](https://img.shields.io/badge/Portfolio_&_Teardowns-1D33E6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://srishti331.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-121212?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/srishti299)
 [![Email](https://img.shields.io/badge/Email-121212?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saransrishti31@gmail.com)
 
@@ -82,7 +83,40 @@ My technical fluency allows me to prototype core logic loops autonomously before
 
 <br/>
 
+## 🔍 Product Teardowns
+One-page growth plans for products I'd love to work on. Each starts from what I saw as a real user, then names the opportunity, a low-cost test and the metric that proves it. **[Read them all on my portfolio →](https://srishti331.github.io)**
+
+| Company | Focus | Read |
+| :--- | :--- | :--- |
+| **GANNI** | Returns, circularity and collab drops: keeping revenue GANNI already wins | [Teardown](https://srishti331.github.io/#ganni) |
+| **Wise** | Owning the move-abroad moment: Expatica, relocation packages, India remittances | [Teardown](https://srishti331.github.io/#wise) |
+| **Bolt** | Bolt Plus retention, cross-service membership and Bolt Money for drivers | [Teardown](https://srishti331.github.io/#bolt) |
+| **Miro** | Expansion revenue from AI credit top-ups, Reforge templates and paid seats | [Teardown](https://srishti331.github.io/#miro) |
+
+<br/>
+
 ## 📂 Production Repositories & Agentic Systems
+
+### 🎬 [SidelineReel](https://github.com/Srishti331/SidelineReel) · [Live demo](https://srishti331.github.io/SidelineReel/)
+> **Confident Roster Tagging: a working PM prototype**
+> A youth-sports app was sending the wrong kid's highlights to families when jersey numbers looked alike (4 vs 14, 12 vs 21). The headline 92% share rate hid it, because it only counted reels that were opened; across every reel generated it was about 64%.
+
+- **Confidence Gate**: Clips below 85% confidence, or with a look-alike number on the roster below 97%, are held out of personal reels instead of guessed.
+- **Human in the Loop**: Coaches see *why* a clip was held and assign it in one tap; parents can flag "Not my kid" to send a clip back for re-tagging.
+- **Live Thresholds**: The prototype computes look-alike pairs from the roster and lets you tune the hold rules with sliders.
+
+<br>
+
+### 🧾 [Apify-Actors](https://github.com/Srishti331/Apify-Actors)
+> **HR Recruiter Actors on the Apify Store**
+> Three pay-per-result actors for recruiters, sharing one deterministic resume engine.
+
+- **Resume Parser API**: PDF/DOCX resume → structured JSON (contacts, skills, experience, education).
+- **JD ↔ Resume Match Scorer**: Ranks resumes against a JD with a 0–100 score plus matched and missing skills.
+- **Resume Anonymizer**: Strips PII for blind screening, with no LLM needed.
+- **Bring-your-own key**: Users can plug in their own LLM key, or the bundled key is covered by per-result pricing.
+
+<br>
 
 ### 🧬 [darwinian-doc-extractor-Public-](https://github.com/Srishti331/darwinian-doc-extractor-Public-)
 > **Self-Evolving, Production-Grade Data Pipeline**
@@ -117,4 +151,3 @@ My technical fluency allows me to prototype core logic loops autonomously before
 
 <sub>Let's build deterministic futures. Reach out on <a href="https://linkedin.com/in/srishti299">LinkedIn</a>.</sub>
 </div>
-
